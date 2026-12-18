@@ -39,7 +39,7 @@ REQUEST_TIMEOUT = 20
 
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
-DATA_FILE = "/data/app/Storage"
+DATA_FILE = "storage.json"
 
 logging.basicConfig(
     level=logging.INFO,
