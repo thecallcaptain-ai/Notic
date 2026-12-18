@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]==22.8
+requests==2.34.2
+pypdfium2==5.15.2
+beautifulsoup4==4.15.0
+Pillow==13.0.0
